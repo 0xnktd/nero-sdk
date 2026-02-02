@@ -1,0 +1,53 @@
+site_name: Nero SDK
+site_description: Observability SDK for voice AI agents
+site_url: https://docs.nero.ai
+
+repo_name: neroai/nero-py
+repo_url: https://github.com/neroai/nero-py
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.sections
+    - content.code.copy
+    - content.code.annotate
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - admonition
+  - pymdownx.details
+  - attr_list
+  - md_in_html
+
+nav:
+  - Home: index.md
+  - Getting Started: getting-started.md
+  - API Reference: api-reference.md
+  - Examples: examples.md
+  - Integrations:
+      - LiveKit: integrations/livekit.md
+      - Pipecat: integrations/pipecat.md
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/neroai
